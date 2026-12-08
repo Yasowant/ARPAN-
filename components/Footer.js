@@ -10,7 +10,7 @@ export default function Footer() {
         <div>
           <Logo size={52} light />
           <p className="footer-tag">{site.tagline}</p>
-          <p className="muted-light">A boutique made only for women — curated sarees, suits, kurtis, lehengas and more.</p>
+          <p className="muted-light">A boutique made only for women — curated kurtis, tops, slacks and more.</p>
         </div>
 
         <div>

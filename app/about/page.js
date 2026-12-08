@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { LogoMark } from "@/components/Logo";
-import GarmentArt from "@/components/GarmentArt";
+import { sitePhotos } from "@/lib/products";
 import { whatsappLink } from "@/lib/site";
 import { WhatsAppIcon } from "@/components/Icons";
 
@@ -24,7 +24,7 @@ export default function AboutPage() {
         <div className="container about-grid">
           <div className="about-visual">
             <div className="arch arch-about">
-              <GarmentArt type="saree" colors={["#5b1a33", "#c9a24b"]} pid="about1" />
+              <img src={sitePhotos.about} alt="A woman in a red embroidered kurti" />
             </div>
             <div className="about-seal"><LogoMark size={96} /></div>
           </div>
@@ -40,7 +40,7 @@ export default function AboutPage() {
             </p>
             <h3>Made only for women</h3>
             <p>
-              From comfortable everyday kurtis to festive suits, statement sarees and bridal lehengas, our boutique in
+              From everyday kurtis and kurti sets to stylish tops and smart slacks, our boutique in
               Tughlakabad Extension is dedicated entirely to women&apos;s fashion. Every piece is handpicked so you can
               shop with confidence — in store or on WhatsApp.
             </p>

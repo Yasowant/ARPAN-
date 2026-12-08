@@ -3,7 +3,7 @@ import CollectionBrowser from "./CollectionBrowser";
 
 export const metadata = {
   title: "Collections",
-  description: "Browse ARPANÉ's women's collection — sarees, suits, kurtis, lehengas, dresses and co-ord sets. Enquire instantly on WhatsApp.",
+  description: "Browse ARPANÉ's women's collection — kurtis, kurti sets, tops and slacks. Enquire instantly on WhatsApp.",
 };
 
 export default function CollectionsPage() {

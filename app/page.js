@@ -1,18 +1,17 @@
 import Link from "next/link";
-import GarmentArt from "@/components/GarmentArt";
 import ProductCard from "@/components/ProductCard";
 import VisitStore from "@/components/VisitStore";
 import { LogoMark } from "@/components/Logo";
 import { WhatsAppIcon, SparkIcon, HeartIcon, BagIcon, NeedleIcon } from "@/components/Icons";
-import { categories, products } from "@/lib/products";
+import { categories, products, sitePhotos } from "@/lib/products";
 import { whatsappLink } from "@/lib/site";
 
-const featuredIds = [1, 3, 7, 5, 10, 11, 4, 8];
+const featuredIds = [1, 5, 9, 2, 6, 10, 3, 11];
 const featured = featuredIds.map((id) => products.find((p) => p.id === id));
 
 const promises = [
   { icon: <SparkIcon />, title: "Handpicked Designs", text: "Every piece is chosen for its fabric, finish and fall — nothing ordinary makes it to our racks." },
-  { icon: <HeartIcon />, title: "Only for Women", text: "A boutique dedicated entirely to women, from everyday kurtis to once-in-a-lifetime bridal wear." },
+  { icon: <HeartIcon />, title: "Only for Women", text: "A boutique dedicated entirely to women, from everyday kurtis to smart tops and slacks." },
   { icon: <BagIcon />, title: "Order on WhatsApp", text: "See something you love? Message us — we'll share photos, sizes and price right away." },
   { icon: <NeedleIcon />, title: "Fit That Flatters", text: "Visit the store and our team will help you find the right size and style for the occasion." },
 ];
@@ -30,7 +29,7 @@ export default function HomePage() {
               Elegance <em>Made</em><br /> Beautiful
             </h1>
             <p className="lead">
-              Sarees, suits, kurtis, lehengas and modern sets — curated with love for every woman and every occasion.
+              Kurtis, tops and slacks — curated with love for every woman, for work, festivals and every day.
             </p>
             <div className="hero-actions">
               <Link href="/collections" className="btn btn-primary">Explore Collection</Link>
@@ -39,21 +38,21 @@ export default function HomePage() {
               </a>
             </div>
             <ul className="hero-points">
-              <li>✦ Festive &amp; Bridal</li>
-              <li>✦ Daily Wear</li>
-              <li>✦ Indo-Western</li>
+              <li>✦ Kurtis &amp; Sets</li>
+              <li>✦ Tops</li>
+              <li>✦ Slacks</li>
             </ul>
           </div>
 
           <div className="hero-visual" aria-hidden="true">
             <div className="arch arch-main">
-              <GarmentArt type="lehenga" colors={["#7a1f3d", "#d4a373"]} pid="hero1" />
+              <img src={sitePhotos.heroMain} alt="" />
             </div>
             <div className="arch arch-side arch-left">
-              <GarmentArt type="saree" colors={["#2f4f4f", "#e9c46a"]} pid="hero2" />
+              <img src={sitePhotos.heroLeft} alt="" />
             </div>
             <div className="arch arch-side arch-right">
-              <GarmentArt type="suit" colors={["#b5838d", "#ffe5d9"]} pid="hero3" />
+              <img src={sitePhotos.heroRight} alt="" />
             </div>
             <div className="hero-seal">
               <LogoMark size={86} />
@@ -67,7 +66,7 @@ export default function HomePage() {
         <div className="marquee-track">
           {[...Array(2)].map((_, i) => (
             <span key={i}>
-              Sarees ✦ Anarkali Suits ✦ Kurtis ✦ Bridal Lehengas ✦ Gowns ✦ Co-ord Sets ✦ Dupattas ✦ Festive Wear ✦&nbsp;
+              Kurtis ✦ Kurti Sets ✦ Printed Tops ✦ Shirts &amp; Blouses ✦ Wide-Leg Slacks ✦ Trousers ✦ Office Wear ✦ Daily Wear ✦&nbsp;
             </span>
           ))}
         </div>
@@ -84,7 +83,7 @@ export default function HomePage() {
             {categories.map((c) => (
               <Link key={c.id} href={`/collections?category=${c.id}`} className="cat-card">
                 <div className="cat-art">
-                  <GarmentArt type={c.art} colors={c.colors} pid={`cat-${c.id}`} />
+                  <img src={c.image} alt={c.name} loading="lazy" />
                 </div>
                 <div className="cat-text">
                   <h3>{c.name}</h3>
@@ -137,11 +136,11 @@ export default function HomePage() {
       <section className="banner">
         <div className="container banner-inner">
           <div>
-            <span className="eyebrow eyebrow-light">Bridal &amp; Festive Edit</span>
-            <h2>Your special day deserves something extraordinary</h2>
-            <p>Lehengas, heavy sarees and festive suits — book a visit and we&apos;ll keep the best pieces ready for you.</p>
+            <span className="eyebrow eyebrow-light">Festive Kurti Edit</span>
+            <h2>Look your best for every festival and occasion</h2>
+            <p>Embroidered kurtis, kurti sets and smart separates — book a visit and we&apos;ll keep the best pieces ready for you.</p>
           </div>
-          <a className="btn btn-gold" href={whatsappLink("Hi ARPANÉ! I'd like to book a visit to see your bridal & festive collection.")} target="_blank" rel="noopener noreferrer">
+          <a className="btn btn-gold" href={whatsappLink("Hi ARPANÉ! I'd like to book a visit to see your kurtis, tops and slacks.")} target="_blank" rel="noopener noreferrer">
             <WhatsAppIcon size={18} /> Book a Visit
           </a>
         </div>

@@ -6,8 +6,8 @@ import { WhatsAppIcon } from "./Icons";
 
 const quick = [
   "Hi ARPANÉ! I want to see your new arrivals.",
-  "Hi! Do you have bridal lehengas available?",
-  "Hi! Please share your saree collection.",
+  "Hi! Please share your latest kurtis.",
+  "Hi! Do you have tops and slacks in my size?",
   "Hi! What are your store timings today?",
 ];
 

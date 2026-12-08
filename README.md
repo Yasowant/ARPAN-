@@ -25,10 +25,11 @@ npm run build && npm start   # production
 | What | File |
 |---|---|
 | Phone, WhatsApp, address, store hours, landmarks | `lib/site.js` |
-| Products, categories, prices, photos | `lib/products.js` |
+| Products, categories, prices, photos (Unsplash links by default) | `lib/products.js` |
 | Colours and fonts | `app/globals.css` (`:root` variables) |
 
-### Adding real product photos
+### Product photos
+The site ships with free-to-use Unsplash photos of kurtis, tops and slacks. To use your own shop photos instead:
 1. Put the photos in `public/products/` (for example `banarasi-red.jpg`).
 2. In `lib/products.js`, set `image: "/products/banarasi-red.jpg"` on that product.
 3. To show a price, set `price: 2499`. If you leave it as `null`, the site shows "Price on WhatsApp".

@@ -15,7 +15,7 @@ export default function ProductCard({ product }) {
           // eslint-disable-next-line @next/next/no-img-element
           <img src={product.image} alt={product.name} loading="lazy" />
         ) : (
-          <GarmentArt type={product.art} colors={product.colors} pid={`p${product.id}`} />
+          <GarmentArt type="kurti" colors={["#5b1a33", "#e9c46a"]} pid={`p${product.id}`} />
         )}
         {product.tag && <span className="product-tag">{product.tag}</span>}
       </div>

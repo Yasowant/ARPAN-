@@ -11,8 +11,8 @@ export const metadata = {
   },
   description: site.description,
   keywords: [
-    "ARPANÉ", "women's boutique Delhi", "Tughlakabad Extension boutique", "sarees New Delhi",
-    "ladies suits", "kurtis", "lehenga", "women's clothing store South Delhi",
+    "ARPANÉ", "women's boutique Delhi", "Tughlakabad Extension boutique", "kurtis New Delhi",
+    "ladies tops", "women's slacks", "kurti sets", "women's clothing store South Delhi",
   ],
   openGraph: {
     title: "ARPANÉ — Women's Collection",
