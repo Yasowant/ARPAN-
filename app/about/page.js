@@ -1,17 +1,21 @@
 import Link from "next/link";
 import { LogoMark } from "@/components/Logo";
 import { sitePhotos } from "@/lib/products";
+import { JsonLd, breadcrumbSchema } from "@/lib/seo";
 import { whatsappLink } from "@/lib/site";
 import { WhatsAppIcon } from "@/components/Icons";
 
 export const metadata = {
-  title: "Our Story",
-  description: "ARPANÉ — a women-only boutique in Tughlakabad Extension, New Delhi. Elegance Made Beautiful.",
+  title: "About ARPANÉ — Women's Boutique in New Delhi",
+  description: "ARPANÉ is a women-only boutique in Tughlakabad Extension, New Delhi, offering handpicked kurtis, tops and slacks. Elegance Made Beautiful.",
+  alternates: { canonical: "/about" },
+  openGraph: { url: "/about" },
 };
 
 export default function AboutPage() {
   return (
     <>
+      <JsonLd data={breadcrumbSchema("About", "/about")} />
       <section className="page-hero">
         <div className="container">
           <span className="eyebrow">Our Story</span>

@@ -5,8 +5,9 @@ import { LogoMark } from "@/components/Logo";
 import { WhatsAppIcon, SparkIcon, HeartIcon, BagIcon, NeedleIcon } from "@/components/Icons";
 import { categories, products, sitePhotos } from "@/lib/products";
 import { whatsappLink } from "@/lib/site";
+import { JsonLd, faqs, faqSchema } from "@/lib/seo";
 
-const featuredIds = [1, 5, 9, 2, 6, 10, 3, 11];
+const featuredIds = [1, 15, 27, 2, 21, 37, 4, 22];
 const featured = featuredIds.map((id) => products.find((p) => p.id === id));
 
 const promises = [
@@ -29,7 +30,7 @@ export default function HomePage() {
               Elegance <em>Made</em><br /> Beautiful
             </h1>
             <p className="lead">
-              Kurtis, tops and slacks — curated with love for every woman, for work, festivals and every day.
+              Kurtis, tops and slacks for women — handpicked at our boutique in Tughlakabad Extension, New Delhi, for work, festivals and every day.
             </p>
             <div className="hero-actions">
               <Link href="/collections" className="btn btn-primary">Explore Collection</Link>
@@ -46,7 +47,7 @@ export default function HomePage() {
 
           <div className="hero-visual" aria-hidden="true">
             <div className="arch arch-main">
-              <img src={sitePhotos.heroMain} alt="" />
+              <img src={sitePhotos.heroMain} alt="Woman in a printed kurti set at ARPANÉ" fetchPriority="high" />
             </div>
             <div className="arch arch-side arch-left">
               <img src={sitePhotos.heroLeft} alt="" />
@@ -144,6 +145,25 @@ export default function HomePage() {
             <WhatsAppIcon size={18} /> Book a Visit
           </a>
         </div>
+      </section>
+
+      {/* FAQ — written for Google and AI assistants as much as for shoppers */}
+      <section className="section">
+        <div className="container narrow">
+          <div className="section-head">
+            <span className="eyebrow">Good to Know</span>
+            <h2>Frequently asked questions</h2>
+          </div>
+          <div className="faq">
+            {faqs.map((f) => (
+              <details key={f.q}>
+                <summary>{f.q}</summary>
+                <p>{f.a}</p>
+              </details>
+            ))}
+          </div>
+        </div>
+        <JsonLd data={faqSchema()} />
       </section>
 
       <VisitStore />
